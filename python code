@@ -1,0 +1,19 @@
+# Simple Python Example
+
+def greet(name):
+    """Greets the user"""
+    return f"Hello, {name}!"
+
+# List and Loop
+fruits = ["apple", "banana", "cherry"]
+for fruit in fruits:
+    print(f"I like {fruit}")
+
+# Using the function
+user = "Developer"
+print(greet(user))
+
+# Basic arithmetic
+x = 10
+y = 5
+print(f"Sum: {x + y}")
